@@ -46,6 +46,7 @@ No audio in git. Scripts, docs, and how a real crate got fixed.
 | Want to browse and plan set ideas before touching a database | [ix_bangers](https://github.com/alkalurop/ix_bangers) |
 | Want beatgrids on a whole playlist without clicking every track | [grid](https://github.com/alkalurop/grid) (GPL) |
 | Want Blender stage stuff beside the booth | [stage](https://github.com/alkalurop/stage) (GPL) |
+| Want BlackHole master audio driving USB PARs on loopback | [emc2](https://github.com/alkalurop/emc2) |
 
 ---
 
@@ -63,7 +64,7 @@ Everything that ships right now is **Python and shell on your Mac** — no insta
 
 Parallel to the crate, visual work is already moving in **ix** — OSC from the decks, local runtime glue, and experiments that will eventually feed Unreal and the rest of the DCC path described above. None of that is a shrink-wrapped product yet; it is the same repo family, the same Apache ethic, and the same rule that control stays on **127.0.0.1** until you deliberately widen it.
 
-**Licenses:** **Apache-2.0** — ix, stems, blackhole, music_migration, ix_bangers. **GPL** — grid, stage.
+**Licenses:** **Apache-2.0** — ix, stems, blackhole, music_migration, ix_bangers, emc2. **GPL** — grid, stage.
 
 ---
 
@@ -88,5 +89,6 @@ Parallel to the crate, visual work is already moving in **ix** — OSC from the 
 | [ix_bangers](https://github.com/alkalurop/ix_bangers) | [ixamal/ix_bangers](https://github.com/ixamal/ix_bangers) |
 | [grid](https://github.com/alkalurop/grid) | [ixamal/grid](https://github.com/ixamal/grid) |
 | [stage](https://github.com/alkalurop/stage) | [ixamal/stage](https://github.com/ixamal/stage) |
+| [emc2](https://github.com/alkalurop/emc2) | [ixamal/emc2](https://github.com/ixamal/emc2) |
 
 Last mirror: **2026-12-02** — SHAs in [ixamal/ix `docs/notes.md`](https://github.com/ixamal/ix/blob/main/docs/notes.md).
