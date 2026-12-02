@@ -22,9 +22,9 @@ The platform story is a straight line from booth to picture. Audio and control d
 
 Sequencing matters because a visual bus is useless if the library lies. **Git ships the foundation first**: music library organization, stems, crates, and remix decks — the boring work that makes paths and names agree across **Apple Music**, **Traktor**, and **Rekordbox**. Only after that foundation holds do we push **OSC** forward into **Unreal**, **ComfyUI**, and other **DCC** delivery paths as proof of concept. What becomes a shrink-wrapped app, what stays a service, and what ships when — that ordering lives in private roadmap notes, not in a public promise date. What you see here is the crate today and the direction of travel tomorrow.
 
-### Progress (Oct 2026)
+### Progress (Dec 2026)
 
-The crate is **playable again** — paths agree across Music.app, Traktor, and Rekordbox; daily **CRATER** / **BABYLON** hygiene; **Mixed In Key** playlists mirrored into both decks; **STEMIT** handshake with the [stems](https://github.com/ixamal/stems) factory. New in **ix**: **`dj-set-remaster-release`** for clipped booth RECs (loudnorm presets, dry/wet blend with the original, peak ceiling) and tighter **genre** fills from Traktor + Music into empty Rekordbox rows. **Next on the Floor:** deck **OSC** into Unreal and the Niagara scrub path already sketched in [ix](https://github.com/ixamal/ix). Visual bus follows the library, not the other way around.
+The crate is still **playable** — paths agree across Music.app, Traktor, and Rekordbox; daily **CRATER** / **BABYLON** hygiene; **Mixed In Key** mirrored into both decks; **STEMIT** + **STEMIT Tracks** dot-role handshake with [stems](https://github.com/ixamal/stems). **CRATER** now shares BABYLON’s phased progress HUD; the phone status widget caches last-good state. **stems** can SMTP-notify when a batch finishes (secrets stay in `~/local_tools/secrets/`, not git) and documents a **STEMIT droplet** macOS app in `docs/APP_DEV.md`. **[stage](https://github.com/ixamal/stage)** ships GPL Blender displacement exporters beside the booth. **Floor Phase 1 prep** in ix: local **ComfyUI** manifest and examples; deck **OSC → Unreal** remains [#9](https://github.com/ixamal/ix/issues/9). Visual bus still follows the library, not the other way around.
 
 ## Two GitHub homes
 
@@ -89,4 +89,4 @@ Parallel to the crate, visual work is already moving in **ix** — OSC from the 
 | [grid](https://github.com/alkalurop/grid) | [ixamal/grid](https://github.com/ixamal/grid) |
 | [stage](https://github.com/alkalurop/stage) | [ixamal/stage](https://github.com/ixamal/stage) |
 
-Last mirror: **2026-10-27** — SHAs in [ixamal/ix `docs/notes.md`](https://github.com/ixamal/ix/blob/main/docs/notes.md).
+Last mirror: **2026-12-02** — SHAs in [ixamal/ix `docs/notes.md`](https://github.com/ixamal/ix/blob/main/docs/notes.md).
