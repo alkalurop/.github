@@ -1,7 +1,9 @@
 # alkalurop/.github
 
-Org profile for [alkalurop](https://github.com/alkalurop). The page people see on GitHub is [`profile/README.md`](profile/README.md).
+Org profile for [alkalurop](https://github.com/alkalurop). The page people see on GitHub is [`profile/README.md`](profile/README.md) (short public blurb).
 
-[ixamal](https://github.com/ixamal) is where work lands; this org gets a **monthly git copy** (15th, Mac script in [ixamal/ix](https://github.com/ixamal/ix) `docs/examples/alkalurop-bridge.sh`). This repo is the landing copy only — not mirrored from ixamal.
+Long-form org copy for the site lives in **ixamal/ix** [`docs/MAIN.md`](https://github.com/ixamal/ix/blob/main/docs/MAIN.md) — not published on the org homepage.
 
-Last mirror: **2026-10-27** — SHAs in [ixamal/ix `docs/notes.md`](https://github.com/ixamal/ix/blob/main/docs/notes.md).
+[ixamal](https://github.com/ixamal) is where work lands; mirrored crate repos get a **monthly git copy** (15th, script in [ixamal/ix](https://github.com/ixamal/ix) `docs/examples/alkalurop-bridge.sh`). This profile repo is landing copy only — not mirrored from ixamal.
+
+Last mirror: **2026-12-02** — SHAs in [ixamal/ix `docs/notes.md`](https://github.com/ixamal/ix/blob/main/docs/notes.md).
